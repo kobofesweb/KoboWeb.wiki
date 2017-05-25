@@ -1,4 +1,7 @@
-Welcome to the KoboWeb wiki!
+光芒祭のWebサイトです。
 
-光芒祭のWebサイトを管理するリポジトリです。
-このリポジトリはFork&Pull Requestの形式でやっていきます。
+光芒祭のWebサイトは、以下の方針で改良を行なっていきます。
+
+* 各個人がこのリポジトリをForkして改良を行う
+* 機能追加、修正等を行なった場合にはPull Requestを発行する
+
