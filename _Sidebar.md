@@ -1,1 +1,0 @@
-<https://koron0902.ddns.net>
